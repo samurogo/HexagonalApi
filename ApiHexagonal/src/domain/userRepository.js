@@ -8,6 +8,10 @@ class UserRepository {
   async findById(id) {
     throw new Error('Not implemented');
   }
+  // 🆕 Nuevo método para buscar por Google ID
+  async findByGoogleId(googleId) {
+    throw new Error('Not implemented');
+  }
 }
 
 module.exports = UserRepository;
